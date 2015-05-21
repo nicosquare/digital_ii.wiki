@@ -18,4 +18,5 @@
 ***
 ### PLANTEAMIENTO:
 
+La materia Electrónica Digital II en la UNIVERSIDAD NACIONAL DE COLOMBIA tiene un enfoque en los SoC
 
