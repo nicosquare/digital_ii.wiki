@@ -9,11 +9,11 @@
 ***
 **EQUIPO**
 
-* Raul Fernando Martinez Oviedo
+* Raul Fernando Martinez Oviedo - rfmartinezo@unal.edu.co
 
-* Álvaro David Arévalo Salazar
+* Álvaro David Arévalo Salazar - adarevalos@unal.edu.co
 
-* Nicolás Mauricio Cuadrado Ávila
+* Nicolás Mauricio Cuadrado Ávila - nmcuadradoa@unal.edu.co
 
 ***
 **CONTEXTO:**
