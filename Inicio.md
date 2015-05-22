@@ -7,7 +7,7 @@
 **Proyecto:** Cuadricóptero
 
 ***
-### EQUIPO:
+**EQUIPO**
 
 * Raul Fernando Martinez Oviedo
 
@@ -16,9 +16,9 @@
 * Nicolás Mauricio Cuadrado Ávila
 
 ***
-### PLANTEAMIENTO DEL PROYECTO:
+**CONTEXTO:**
 
-La materia Electrónica Digital II en la UNIVERSIDAD NACIONAL DE COLOMBIA tiene un enfoque en los SoC, en donde se busca desarrollar un proyecto en el que se aprovechen las ventajas de usar un elemento con la caraterísticas de un SoC en lugar de un microprocesador. Dicho proyecto, debe ser ejecutado utilizando una FPGA.
+La materia Electrónica Digital II en la UNIVERSIDAD NACIONAL DE COLOMBIA hace enfasis en el uso delos SoC (system on chip), en donde se busca desarrollar un proyecto en el que se aprovechen las ventajas de usar un elemento con la caraterísticas de un SoC en lugar de un microprocesador, todo a travésde una FPGA, aprovechando las capacidades de desarrollo de prototipos de hardware de esta.
 
 En el caso del proyecto de curso que se encuentra en este repositorio, se planteó el desarrollo del sistema de procesamiento para un cuadricoptero de bajo costo, en donde de manera inicial se parte de las siguientes carácteristicas técnicas:
 
