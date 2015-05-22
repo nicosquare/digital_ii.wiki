@@ -2,7 +2,7 @@
 
 **DEPARTAMENTO DE INGENIERÍA ELÉCTRICA Y ELECTRÓNICA**
 
-**Materia:** Electrónica Digital II
+**ELECTRÓNICO DIGITAL II 2015-I**
 
 **Proyecto:** Cuadricóptero
 
