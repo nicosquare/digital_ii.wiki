@@ -1,0 +1,1 @@
+[Inicio](https://github.com/nicosquare/digital_ii/wiki/Inicio)
