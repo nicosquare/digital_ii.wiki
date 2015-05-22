@@ -25,3 +25,14 @@ En el caso del proyecto de curso que se encuentra en este repositorio, se plante
 * **Lenguaje HDL:** Verilog
 * **Tarjeta de desarrollo:** Digilent Nexys4
 * **SoC:** LM32 Lattice
+
+De acuerdo a los límites tanto de presupuesto como de alcance de conocimientos del curso, se eligió para este proyecto un cuadricóptero de la empresa koreana Syma, su referencia es **Syma X5**. Este multirotor cuenta con carácteristicas técnicas bastante buenas si se tiene en cuenta el precio, entre las opciones del mercado era la mejor elección. Sus carácterísticas relevantes son:
+
+* **Tipo de control:** Remoto (RF).
+* **Alcance de control:** 50 metros.
+* **Batería:** 3.7V 500mAh LiPO
+* **Método de carga de la batería:** USB
+* **Tiempo aproimado de carga:** 100 minutos.
+* **Duración aproximada de batería:** 7 minutos.
+
+  
