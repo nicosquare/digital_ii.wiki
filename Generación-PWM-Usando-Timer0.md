@@ -16,6 +16,13 @@ Señales de PWM son utilizadas comunmente en el control de aplicaciones. Su uso 
 Nota: Ciertos sistemas pueden requerir frecuencias superiores a las mostradas anteriormente y dependerá del tipo de respuesta requerido.
 
 A continuación se muestran algunos gráficos demostrando señales PWM con diferentes ciclos de trabajo:
+***
+
+![Ciclo de trabajo 25%](http://digital.ni.com/public.nsf/$CXIV/ATTACH-AEEE-9FMNCP/$FILE/PWM%20Graph%201%20Modified.png)
+
+
+
+
 
 REFERENCIAS
 ***
