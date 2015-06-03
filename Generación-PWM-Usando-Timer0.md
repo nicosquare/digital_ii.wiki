@@ -20,9 +20,9 @@ A continuación se muestran algunos gráficos demostrando señales PWM con difer
 
 ![Ciclo de trabajo 25%](http://digital.ni.com/public.nsf/$CXIV/ATTACH-AEEE-9FMNCP/$FILE/PWM%20Graph%201%20Modified.png)
 
+![Ciclo de trabajo 50%](http://digital.ni.com/public.nsf/$CXIV/ATTACH-AEEE-9FMNCZ/$FILE/PWM%20Graph%202%20Modified.png)
 
-
-
+![Ciclo de trabajo 75%](http://digital.ni.com/public.nsf/$CXIV/ATTACH-AEEE-9FMND4/$FILE/PWM%20Graph%203%20Modified.png)
 
 REFERENCIAS
 ***
