@@ -1,0 +1,2 @@
+**¿QUÉ ES PWM?**
+La modulación por ancho de pulsos (PWM) de una señal o fuente de energía es una técnica en la que se modifica el ciclo de trabajo de una señal periódica, ya sea para transmitir información a través de un canal de comunicaciones o para controlar la cantidad de energía que se envía a una carga.
