@@ -9,9 +9,9 @@ Para crear una señal de 3V dada una fuente digital que puede ser alta (5V) o ba
 
 Señales de PWM son utilizadas comunmente en el control de aplicaciones. Su uso principal es el control de motores de corriente continua, aunque también pueden ser utilizadas para controlar válvulas, bombas, sistemas hidráulicos, y algunos otros dispositivos mecánicos. La frecuencia a la cual la señal de PWM se generará, dependerá de la aplicación y del tiempo de respuesta del sistema que está siendo controlado. A continuación se muestran algunas aplicaciones y sus respectivas frecuencias:
 
-    Calentar elementos o sistemas con tiempos de respuesta lentos: 10-100 Hz o superior.
-    Motores eléctricos de corriente continua: 5-10 kHz o superior.
-    Fuentes de poder o amplificadores de audio: 20-200 kHz o superior.
+* Calentar elementos o sistemas con tiempos de respuesta lentos: 10-100 Hz o superior.
+* Motores eléctricos de corriente continua: 5-10 kHz o superior.
+* Fuentes de poder o amplificadores de audio: 20-200 kHz o superior.
 
 Nota: Ciertos sistemas pueden requerir frecuencias superiores a las mostradas anteriormente y dependerá del tipo de respuesta requerido.
 
@@ -19,6 +19,7 @@ A continuación se muestran algunos gráficos demostrando señales PWM con difer
 ***
 
 ![Ciclo de trabajo 25%](http://digital.ni.com/public.nsf/$CXIV/ATTACH-AEEE-9FMNCP/$FILE/PWM%20Graph%201%20Modified.png)
+
 
 ![Ciclo de trabajo 50%](http://digital.ni.com/public.nsf/$CXIV/ATTACH-AEEE-9FMNCZ/$FILE/PWM%20Graph%202%20Modified.png)
 
